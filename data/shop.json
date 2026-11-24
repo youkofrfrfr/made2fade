@@ -46,6 +46,12 @@
   },
   "reviews": [
     {
+      "name": "Tequila B.",
+      "stars": 5,
+      "date": "2026-11-23",
+      "barber": "tony"
+    },
+    {
       "name": "Joe",
       "stars": 5,
       "date": "2026-11-21",
@@ -97,12 +103,6 @@
       "date": "2026-11-12",
       "barber": "cera",
       "text": "She's been reliable when it comes to booking appointments"
-    },
-    {
-      "name": "Chudi M.",
-      "stars": 5,
-      "date": "2026-11-12",
-      "barber": "tony"
     },
     {
       "name": "Larry C.",
@@ -207,7 +207,7 @@
       "photo": "/assets/barbers/tony.jpg",
       "bio": "Where precision, professionalism and consistency come first. Clean fades, sharp lineups, full transformations and scalp micropigmentation.",
       "rating": 5,
-      "reviewCount": 242,
+      "reviewCount": 243,
       "booking": "https://book.thecut.co/tonyfuller",
       "bookingLabel": "theCut",
       "social": {
