@@ -46,6 +46,20 @@
   },
   "reviews": [
     {
+      "name": "Mike C.",
+      "stars": 5,
+      "date": "2026-11-25",
+      "barber": "d",
+      "text": "My haircut looks good every time, keeps conversations going, overall great barber, I recommend!"
+    },
+    {
+      "name": "Sixtyreddot C.",
+      "stars": 5,
+      "date": "2026-11-25",
+      "barber": "d",
+      "text": "Patience with kids and good hand 🙏"
+    },
+    {
       "name": "Craig M.",
       "stars": 5,
       "date": "2026-11-24",
@@ -151,20 +165,6 @@
       "stars": 5,
       "date": "2026-10-25",
       "barber": "dom"
-    },
-    {
-      "name": "Carl J.",
-      "stars": 5,
-      "date": "2026-10-25",
-      "barber": "d",
-      "text": "Very patient and listens to requests"
-    },
-    {
-      "name": "Jay S.",
-      "stars": 5,
-      "date": "2026-10-25",
-      "barber": "d",
-      "text": "Very professional he’ll get you right!"
     },
     {
       "name": "Walter G.",
@@ -508,7 +508,7 @@
       "photo": "/assets/barbers/d.jpg",
       "bio": "Trained and licensed, specializing in kid cuts, transformations and clean all-even cuts. Walk-ins welcome, just come inside or give a call.",
       "rating": 5,
-      "reviewCount": 13,
+      "reviewCount": 15,
       "booking": "https://app.thecut.co/barbers/onewayfade-d",
       "bookingLabel": "theCut",
       "social": {
