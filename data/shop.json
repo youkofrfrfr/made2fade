@@ -46,6 +46,19 @@
   },
   "reviews": [
     {
+      "name": "Jeremiah S.",
+      "stars": 5,
+      "date": "2026-12-06",
+      "barber": "tony"
+    },
+    {
+      "name": "Zay A.",
+      "stars": 5,
+      "date": "2026-12-06",
+      "barber": "d",
+      "text": "Top Tier Service and convos buddy brought me back to life no cap 🗣️"
+    },
+    {
       "name": "Keionis",
       "stars": 5,
       "date": "2026-12-06",
@@ -102,20 +115,7 @@
       "barber": "d"
     },
     {
-      "name": "Mike C.",
-      "stars": 5,
-      "date": "2026-11-25",
-      "barber": "d",
-      "text": "My haircut looks good every time, keeps conversations going, overall great barber, I recommend!"
-    },
-    {
       "name": "Craig M.",
-      "stars": 5,
-      "date": "2026-11-24",
-      "barber": "tony"
-    },
-    {
-      "name": "Rod",
       "stars": 5,
       "date": "2026-11-24",
       "barber": "tony"
@@ -206,7 +206,7 @@
       "photo": "/assets/barbers/tony.jpg",
       "bio": "Where precision, professionalism and consistency come first. Clean fades, sharp lineups, full transformations and scalp micropigmentation.",
       "rating": 5,
-      "reviewCount": 248,
+      "reviewCount": 249,
       "booking": "https://book.thecut.co/tonyfuller",
       "bookingLabel": "theCut",
       "social": {
@@ -508,7 +508,7 @@
       "photo": "/assets/barbers/d.jpg",
       "bio": "Trained and licensed, specializing in kid cuts, transformations and clean all-even cuts. Walk-ins welcome, just come inside or give a call.",
       "rating": 5,
-      "reviewCount": 19,
+      "reviewCount": 20,
       "booking": "https://app.thecut.co/barbers/onewayfade-d",
       "bookingLabel": "theCut",
       "social": {
