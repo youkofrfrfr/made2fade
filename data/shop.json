@@ -46,6 +46,12 @@
   },
   "reviews": [
     {
+      "name": "Raul F.",
+      "stars": 5,
+      "date": "2026-12-10",
+      "barber": "d"
+    },
+    {
       "name": "Rahsheen W.",
       "stars": 5,
       "date": "2026-12-10",
@@ -57,6 +63,13 @@
       "date": "2026-12-10",
       "barber": "d",
       "text": "Getting laid tonight fosho glooks"
+    },
+    {
+      "name": "Derry",
+      "stars": 5,
+      "date": "2026-12-10",
+      "barber": "marcus",
+      "text": "Great haircut , will be coming back !"
     },
     {
       "name": "E L.",
@@ -88,12 +101,6 @@
       "date": "2026-12-06",
       "barber": "d",
       "text": "Top Tier Service and convos buddy brought me back to life no cap 🗣️"
-    },
-    {
-      "name": "Keionis",
-      "stars": 5,
-      "date": "2026-12-06",
-      "barber": "d"
     },
     {
       "name": "David K.",
@@ -507,7 +514,7 @@
       "photo": "/assets/barbers/d.jpg",
       "bio": "Trained and licensed, specializing in kid cuts, transformations and clean all-even cuts. Walk-ins welcome, just come inside or give a call.",
       "rating": 5,
-      "reviewCount": 23,
+      "reviewCount": 24,
       "booking": "https://app.thecut.co/barbers/onewayfade-d",
       "bookingLabel": "theCut",
       "social": {
@@ -727,7 +734,9 @@
           "minutes": 60,
           "note": "Travel, cut, hot towel, razor and hair & beard oil"
         }
-      ]
+      ],
+      "rating": 5,
+      "reviewCount": 1
     },
     {
       "id": "cera",
