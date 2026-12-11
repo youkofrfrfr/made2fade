@@ -46,6 +46,13 @@
   },
   "reviews": [
     {
+      "name": "Ashleigh B.",
+      "stars": 5,
+      "date": "2026-12-11",
+      "barber": "marcus",
+      "text": "Marcus was wonderful with my son for his first haircut with him. We will be back routinely to get his hair cut. A professional and caring barber"
+    },
+    {
       "name": "Raul F.",
       "stars": 5,
       "date": "2026-12-10",
@@ -736,7 +743,7 @@
         }
       ],
       "rating": 5,
-      "reviewCount": 1
+      "reviewCount": 2
     },
     {
       "id": "cera",
