@@ -46,17 +46,16 @@
   },
   "reviews": [
     {
+      "name": "Ethan K.",
+      "stars": 5,
+      "date": "2026-12-12",
+      "barber": "dom"
+    },
+    {
       "name": "Tay G.",
       "stars": 5,
       "date": "2026-12-12",
       "barber": "d"
-    },
-    {
-      "name": "Matt J.",
-      "stars": 5,
-      "date": "2026-12-12",
-      "barber": "d",
-      "text": "Barber D was outstanding! From the moment I reached out through The Cut app, his professionalism and responsiveness stood out. He responded immediately and made the entire experience smooth and enjoyable. I especially appreciated the tim…"
     },
     {
       "name": "Marcus G.",
@@ -64,6 +63,13 @@
       "date": "2026-12-12",
       "barber": "d",
       "text": "Amazing cut!! Thanks!"
+    },
+    {
+      "name": "Matt J.",
+      "stars": 5,
+      "date": "2026-12-11",
+      "barber": "d",
+      "text": "Barber D was outstanding! From the moment I reached out through The Cut app, his professionalism and responsiveness stood out. He responded immediately and made the entire experience smooth and enjoyable. I especially appreciated the tim…"
     },
     {
       "name": "Ashleigh B.",
@@ -178,12 +184,6 @@
       "stars": 5,
       "date": "2026-11-08",
       "barber": "dashawn"
-    },
-    {
-      "name": "Mariama S.",
-      "stars": 5,
-      "date": "2026-11-03",
-      "barber": "dom"
     },
     {
       "name": "LJ F.",
@@ -350,7 +350,7 @@
       "photo": "/assets/barbers/dom.jpg",
       "bio": "Cutting in Stafford since 2018 with 250+ five-star reviews. Fades, afro mohawks, Caesars and beard work for adults and kids.",
       "rating": 5,
-      "reviewCount": 255,
+      "reviewCount": 256,
       "booking": "https://app.thecut.co/barbers/dom",
       "bookingLabel": "theCut",
       "cuts": [
