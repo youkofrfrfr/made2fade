@@ -46,6 +46,13 @@
   },
   "reviews": [
     {
+      "name": "Brian T.",
+      "stars": 5,
+      "date": "2026-12-16",
+      "barber": "d",
+      "text": "Best barber in stafford fast and everything was sharp and clean"
+    },
+    {
       "name": "Ethan K.",
       "stars": 5,
       "date": "2026-12-12",
@@ -80,12 +87,6 @@
     },
     {
       "name": "Raul F.",
-      "stars": 5,
-      "date": "2026-12-10",
-      "barber": "d"
-    },
-    {
-      "name": "Rahsheen W.",
       "stars": 5,
       "date": "2026-12-10",
       "barber": "d"
@@ -521,7 +522,7 @@
       "photo": "/assets/barbers/d.jpg",
       "bio": "Trained and licensed, specializing in kid cuts, transformations and clean all-even cuts. Walk-ins welcome, just come inside or give a call.",
       "rating": 5,
-      "reviewCount": 27,
+      "reviewCount": 28,
       "booking": "https://app.thecut.co/barbers/onewayfade-d",
       "bookingLabel": "theCut",
       "social": {
