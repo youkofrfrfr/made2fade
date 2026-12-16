@@ -46,6 +46,12 @@
   },
   "reviews": [
     {
+      "name": "Zyhir H.",
+      "stars": 5,
+      "date": "2026-12-16",
+      "barber": "d"
+    },
+    {
       "name": "Brian T.",
       "stars": 5,
       "date": "2026-12-16",
@@ -84,12 +90,6 @@
       "date": "2026-12-11",
       "barber": "marcus",
       "text": "Marcus was wonderful with my son for his first haircut with him. We will be back routinely to get his hair cut. A professional and caring barber"
-    },
-    {
-      "name": "Raul F.",
-      "stars": 5,
-      "date": "2026-12-10",
-      "barber": "d"
     },
     {
       "name": "Derry",
@@ -522,7 +522,7 @@
       "photo": "/assets/barbers/d.jpg",
       "bio": "Trained and licensed, specializing in kid cuts, transformations and clean all-even cuts. Walk-ins welcome, just come inside or give a call.",
       "rating": 5,
-      "reviewCount": 28,
+      "reviewCount": 29,
       "booking": "https://app.thecut.co/barbers/onewayfade-d",
       "bookingLabel": "theCut",
       "social": {
