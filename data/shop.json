@@ -46,6 +46,13 @@
   },
   "reviews": [
     {
+      "name": "Marcus H.",
+      "stars": 5,
+      "date": "2026-12-18",
+      "barber": "tony",
+      "text": "The best barber on the planet🔥 He is truly made 2 fade🔥"
+    },
+    {
       "name": "Frank S.",
       "stars": 5,
       "date": "2026-12-17",
@@ -147,12 +154,6 @@
       "barber": "tony"
     },
     {
-      "name": "Jay F.",
-      "stars": 5,
-      "date": "2026-11-29",
-      "barber": "tony"
-    },
-    {
       "name": "Anisé",
       "stars": 5,
       "date": "2026-11-13",
@@ -220,7 +221,7 @@
       "photo": "/assets/barbers/tony.jpg",
       "bio": "Where precision, professionalism and consistency come first. Clean fades, sharp lineups, full transformations and scalp micropigmentation.",
       "rating": 5,
-      "reviewCount": 250,
+      "reviewCount": 251,
       "booking": "https://book.thecut.co/tonyfuller",
       "bookingLabel": "theCut",
       "social": {
