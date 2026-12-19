@@ -46,6 +46,12 @@
   },
   "reviews": [
     {
+      "name": "Michael G.",
+      "stars": 5,
+      "date": "2026-12-19",
+      "barber": "tony"
+    },
+    {
       "name": "Marcus H.",
       "stars": 5,
       "date": "2026-12-18",
@@ -90,18 +96,18 @@
       "barber": "d"
     },
     {
+      "name": "Matt J.",
+      "stars": 5,
+      "date": "2026-12-12",
+      "barber": "d",
+      "text": "Barber D was outstanding! From the moment I reached out through The Cut app, his professionalism and responsiveness stood out. He responded immediately and made the entire experience smooth and enjoyable. I especially appreciated the tim…"
+    },
+    {
       "name": "Marcus G.",
       "stars": 5,
       "date": "2026-12-12",
       "barber": "d",
       "text": "Amazing cut!! Thanks!"
-    },
-    {
-      "name": "Matt J.",
-      "stars": 5,
-      "date": "2026-12-11",
-      "barber": "d",
-      "text": "Barber D was outstanding! From the moment I reached out through The Cut app, his professionalism and responsiveness stood out. He responded immediately and made the entire experience smooth and enjoyable. I especially appreciated the tim…"
     },
     {
       "name": "Ashleigh B.",
@@ -146,12 +152,6 @@
       "stars": 5,
       "date": "2026-12-04",
       "barber": "dom"
-    },
-    {
-      "name": "Thom",
-      "stars": 5,
-      "date": "2026-11-30",
-      "barber": "tony"
     },
     {
       "name": "Anisé",
@@ -221,7 +221,7 @@
       "photo": "/assets/barbers/tony.jpg",
       "bio": "Where precision, professionalism and consistency come first. Clean fades, sharp lineups, full transformations and scalp micropigmentation.",
       "rating": 5,
-      "reviewCount": 251,
+      "reviewCount": 252,
       "booking": "https://book.thecut.co/tonyfuller",
       "bookingLabel": "theCut",
       "social": {
