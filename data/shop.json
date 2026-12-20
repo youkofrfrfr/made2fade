@@ -96,6 +96,13 @@
       "text": "Best barber in stafford fast and everything was sharp and clean"
     },
     {
+      "name": "Matt J.",
+      "stars": 5,
+      "date": "2026-12-13",
+      "barber": "d",
+      "text": "Barber D was outstanding! From the moment I reached out through The Cut app, his professionalism and responsiveness stood out. He responded immediately and made the entire experience smooth and enjoyable. I especially appreciated the tim…"
+    },
+    {
       "name": "Ethan K.",
       "stars": 5,
       "date": "2026-12-12",
@@ -106,13 +113,6 @@
       "stars": 5,
       "date": "2026-12-12",
       "barber": "d"
-    },
-    {
-      "name": "Matt J.",
-      "stars": 5,
-      "date": "2026-12-12",
-      "barber": "d",
-      "text": "Barber D was outstanding! From the moment I reached out through The Cut app, his professionalism and responsiveness stood out. He responded immediately and made the entire experience smooth and enjoyable. I especially appreciated the tim…"
     },
     {
       "name": "Ashleigh B.",
