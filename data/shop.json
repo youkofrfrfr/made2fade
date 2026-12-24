@@ -102,6 +102,13 @@
       "barber": "dom"
     },
     {
+      "name": "Derry",
+      "stars": 5,
+      "date": "2026-12-17",
+      "barber": "marcus",
+      "text": "Great haircut , will be coming back ! Thu 24 Fri 25 Sat 26 Sun 27 Mon 28 Tue 29 Wed 30"
+    },
+    {
       "name": "Zyhir H.",
       "stars": 5,
       "date": "2026-12-16",
@@ -132,13 +139,6 @@
       "date": "2026-12-11",
       "barber": "marcus",
       "text": "Marcus was wonderful with my son for his first haircut with him. We will be back routinely to get his hair cut. A professional and caring barber"
-    },
-    {
-      "name": "Derry",
-      "stars": 5,
-      "date": "2026-12-10",
-      "barber": "marcus",
-      "text": "Great haircut , will be coming back !"
     },
     {
       "name": "E L.",
