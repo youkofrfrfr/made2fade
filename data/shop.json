@@ -122,6 +122,13 @@
       "text": "Best barber in stafford fast and everything was sharp and clean"
     },
     {
+      "name": "Derry",
+      "stars": 5,
+      "date": "2026-12-13",
+      "barber": "marcus",
+      "text": "Great haircut , will be coming back ! Sun 27 Mon 28 Tue 29 Wed 30 Thu 31 Fri 1 Sat 2"
+    },
+    {
       "name": "Ethan K.",
       "stars": 5,
       "date": "2026-12-12",
@@ -132,13 +139,6 @@
       "stars": 5,
       "date": "2026-12-12",
       "barber": "d"
-    },
-    {
-      "name": "Derry",
-      "stars": 5,
-      "date": "2026-12-12",
-      "barber": "marcus",
-      "text": "Great haircut , will be coming back !"
     },
     {
       "name": "Ashleigh B.",
