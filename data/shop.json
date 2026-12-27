@@ -46,6 +46,13 @@
   },
   "reviews": [
     {
+      "name": "Malik A.",
+      "stars": 5,
+      "date": "2026-12-27",
+      "barber": "d",
+      "text": "Good cut, Chill dude"
+    },
+    {
       "name": "Briana B.",
       "stars": 5,
       "date": "2026-12-24",
@@ -126,19 +133,13 @@
       "stars": 5,
       "date": "2026-12-13",
       "barber": "marcus",
-      "text": "Great haircut , will be coming back ! Sun 27 Mon 28 Tue 29 Wed 30 Thu 31 Fri 1 Sat 2"
+      "text": "Great haircut , will be coming back !"
     },
     {
       "name": "Ethan K.",
       "stars": 5,
       "date": "2026-12-12",
       "barber": "dom"
-    },
-    {
-      "name": "Tay G.",
-      "stars": 5,
-      "date": "2026-12-12",
-      "barber": "d"
     },
     {
       "name": "Ashleigh B.",
@@ -535,7 +536,7 @@
       "photo": "/assets/barbers/d.jpg",
       "bio": "Trained and licensed, specializing in kid cuts, transformations and clean all-even cuts. Walk-ins welcome, just come inside or give a call.",
       "rating": 5,
-      "reviewCount": 31,
+      "reviewCount": 32,
       "booking": "https://app.thecut.co/barbers/onewayfade-d",
       "bookingLabel": "theCut",
       "social": {
