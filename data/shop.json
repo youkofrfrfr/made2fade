@@ -46,6 +46,13 @@
   },
   "reviews": [
     {
+      "name": "Derry",
+      "stars": 5,
+      "date": "2026-12-29",
+      "barber": "d",
+      "text": "Great barber cuts both of my kids my 4yr old and 6yr old very patient , my kids love him as a barber ! And he shapes me up as well ! Overall 10/10 i recommend!"
+    },
+    {
       "name": "Malik A.",
       "stars": 5,
       "date": "2026-12-27",
@@ -120,13 +127,6 @@
       "stars": 5,
       "date": "2026-12-16",
       "barber": "d"
-    },
-    {
-      "name": "Brian T.",
-      "stars": 5,
-      "date": "2026-12-16",
-      "barber": "d",
-      "text": "Best barber in stafford fast and everything was sharp and clean"
     },
     {
       "name": "Derry",
@@ -536,7 +536,7 @@
       "photo": "/assets/barbers/d.jpg",
       "bio": "Trained and licensed, specializing in kid cuts, transformations and clean all-even cuts. Walk-ins welcome, just come inside or give a call.",
       "rating": 5,
-      "reviewCount": 32,
+      "reviewCount": 33,
       "booking": "https://app.thecut.co/barbers/onewayfade-d",
       "bookingLabel": "theCut",
       "social": {
