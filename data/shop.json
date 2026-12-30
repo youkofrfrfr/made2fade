@@ -46,6 +46,18 @@
   },
   "reviews": [
     {
+      "name": "Bradlee R.",
+      "stars": 5,
+      "date": "2026-12-30",
+      "barber": "dom"
+    },
+    {
+      "name": "ZO",
+      "stars": 5,
+      "date": "2026-12-30",
+      "barber": "marcus"
+    },
+    {
       "name": "Derry",
       "stars": 5,
       "date": "2026-12-29",
@@ -153,12 +165,6 @@
       "stars": 5,
       "date": "2026-12-08",
       "barber": "tony"
-    },
-    {
-      "name": "Jordan P.",
-      "stars": 5,
-      "date": "2026-12-07",
-      "barber": "dom"
     },
     {
       "name": "Jeremiah S.",
@@ -365,7 +371,7 @@
       "photo": "/assets/barbers/dom.jpg",
       "bio": "Cutting in Stafford since 2018 with 250+ five-star reviews. Fades, afro mohawks, Caesars and beard work for adults and kids.",
       "rating": 5,
-      "reviewCount": 259,
+      "reviewCount": 260,
       "booking": "https://app.thecut.co/barbers/dom",
       "bookingLabel": "theCut",
       "cuts": [
@@ -758,7 +764,7 @@
         }
       ],
       "rating": 5,
-      "reviewCount": 4
+      "reviewCount": 5
     },
     {
       "id": "cera",
